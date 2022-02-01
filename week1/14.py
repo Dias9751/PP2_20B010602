@@ -1,19 +1,19 @@
 string = input()
 bukva = input()
-cnt = ans = ans2 = 0
+cnt = ans = -1
+
 while len(string)>=len(bukva):
-    if string.find(bukva)>=0  and cnt == 0:
+    if string.find(bukva)>=0  and cnt == -1:
         ans = string.find(bukva)
-        cnt += 1
-        string = string[string.find(bukva)+1::1]
-    elif string.find(bukva)>=0  and cnt != 0:
-        ans2 = string.find(bukva)
+        cnt += 1 + ans
+        string = string[cnt::1]
+    elif string.find(bukva)>=0  and cnt != -1:
+        cnt += 1 + string.find(bukva)
         string = string[string.find(bukva)+1::1]
     else:
         break
-    
 
-if ans == ans2 and ans != 0:
+if ans == cnt and ans != -1:
     print(ans)
-elif ans != ans2 and ans != 0:
-    print (ans, " ", ans2)
+elif ans != cnt and ans != -1:
+    print (ans, cnt)
