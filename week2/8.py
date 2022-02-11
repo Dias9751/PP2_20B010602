@@ -4,7 +4,7 @@ while index < len(a):
     if index + a[index] >= len(a)-1:
             print('1')
             break
-    elif a[index] == 0 and index == 0:
+    elif a[index] == 0:
         print('0')
         break
     else:
