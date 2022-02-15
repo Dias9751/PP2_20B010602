@@ -98,7 +98,7 @@ def average_IMDB(m):                                                           #
         cnt += m[i]["imdb"]
     return cnt/len(m)
 
-def average_IMDB_and_category(m, c):
+def average_IMDB_and_category(m, c):                                           #5
     cnt = sum1 = 0 
     for i in range(len(m)):
         if m[i]["category"] == c:
@@ -114,7 +114,7 @@ category_of_f(movies, "Thriller")                                               
 print('\n\n\n')
 print("Average IMDB is {:0.2f}".format(average_IMDB(movies)), '\n\n\n')         #4
 
-print("Average IMDB of is {:0.2f}".format(average_IMDB_and_category(movies, "Comedy")))
+print("Average IMDB of is {:0.2f}".format(average_IMDB_and_category(movies, "Comedy")))     #5
 
 
 
