@@ -18,8 +18,8 @@ def show_all_files(path, level):
             show_all_files(target_path, level + 1)
 
 
-# BASE_URL = os.getcwd()
-path = '/Users/askar/Documents/KBTU/PP2_2022'
+path = os.getcwd()
+#path = '/Users/askar/Documents/KBTU/PP2_2022'
 
 show_all_files(path, 0)
 # '.'
